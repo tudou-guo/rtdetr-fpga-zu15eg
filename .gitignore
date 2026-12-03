@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Compiled shared libraries
+*.so
+*.dll
+*.dylib
+*.o
+
+# Large model checkpoints, datasets, exported binaries & golden vectors
+checkpoints/*.pth
+checkpoints/*.pt
+checkpoints/*.onnx
+export_fpga/*.bin
+export_fpga/model_manifest*.json
+golden_vectors/
+VOCdevkit/
+data/voc_train.json
+data/voc_val.json
+data/voc_test.json
+third_party/
+
+# Prebuilt FPGA bitstreams & hardware handoff (distribute via GitHub Releases)
+pynq/*.bit
+pynq/*.hwh
+pynq/*.bin
+pynq/model_manifest*.json
+pynq/golden_samples/
+*.mp4
+*.avi
+result*.jpg
+result*.png
+
+# Vivado & xsim generated projects, caches, logs, checkpoints
+hw/.Xil/
+hw/ip_repo/
+hw/vivado/.Xil/
+hw/vivado/rtdetr_zu15eg_proj/
+hw/vivado/pkg_tmp/
+hw/vivado/*.log
+hw/vivado/*.jou
+hw/vivado/*.dcp
+hw/vivado/*.str
+hw/vivado/*.pb
+hw/rtl/sim_v25/
+hw/rtl/sim_v3/
+hw/rtl/xsim.dir/
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+*.dcp
+*.xpr
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

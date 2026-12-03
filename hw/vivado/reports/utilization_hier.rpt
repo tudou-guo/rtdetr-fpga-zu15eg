@@ -1,0 +1,41 @@
+Copyright 1986-2021 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2021.1 (win64) Build 3247384 Thu Jun 10 19:36:33 MDT 2021
+| Date         : Tue Dec  1 22:37:42 2026
+| Host         : admin running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file D:/rtdetr_fpga_zu15eg/hw/vivado/utilization_hier.rpt
+| Design       : design_1_wrapper
+| Device       : xczu15egffvb1156-2
+| Design State : Physopt postRoute
+-----------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------+---------------------------------------------------------------------+------------+------------+---------+------+--------+--------+--------+------+------------+
+|        Instance        |                                Module                               | Total LUTs | Logic LUTs | LUTRAMs | SRLs |   FFs  | RAMB36 | RAMB18 | URAM | DSP Blocks |
++------------------------+---------------------------------------------------------------------+------------+------------+---------+------+--------+--------+--------+------+------------+
+| design_1_wrapper       |                                                               (top) |      76841 |      76081 |       8 |  752 | 101272 |     73 |     50 |   64 |        560 |
+|   design_1_i           |                                                            design_1 |      76841 |      76081 |       8 |  752 | 101272 |     73 |     50 |   64 |        560 |
+|     (design_1_i)       |                                                            design_1 |          0 |          0 |       0 |    0 |      0 |      0 |      0 |    0 |          0 |
+|     axi_smc_ctrl       |                                             design_1_axi_smc_ctrl_0 |        439 |        438 |       0 |    1 |    481 |      0 |      0 |    0 |          0 |
+|       inst             |                                     design_1_axi_smc_ctrl_0_bd_ec3b |        439 |        438 |       0 |    1 |    481 |      0 |      0 |    0 |          0 |
+|     clk_gen_0          |                                                design_1_clk_gen_0_0 |          0 |          0 |       0 |    0 |      6 |      0 |      0 |    0 |          0 |
+|       inst             |                         design_1_clk_gen_0_0_rtdetr_clk_gen_wrapper |          0 |          0 |       0 |    0 |      6 |      0 |      0 |    0 |          0 |
+|     rst_ps8_1x         |                                               design_1_rst_ps8_1x_0 |         34 |         33 |       0 |    1 |     51 |      0 |      0 |    0 |          0 |
+|       U0               |                                design_1_rst_ps8_1x_0_proc_sys_reset |         34 |         33 |       0 |    1 |     51 |      0 |      0 |    0 |          0 |
+|     rtdetr_accel_0     |                                           design_1_rtdetr_accel_0_0 |      76370 |      75612 |       8 |  750 | 100734 |     73 |     50 |   64 |        560 |
+|       (rtdetr_accel_0) |                                           design_1_rtdetr_accel_0_0 |          4 |          4 |       0 |    0 |      0 |      0 |      0 |    0 |          0 |
+|       inst             |                      design_1_rtdetr_accel_0_0_rtdetr_accel_wrapper |      76367 |      75609 |       8 |  750 | 100734 |     73 |     50 |   64 |        560 |
+|     zynq_ultra_ps_e_0  |                                        design_1_zynq_ultra_ps_e_0_0 |          0 |          0 |       0 |    0 |      0 |      0 |      0 |    0 |          0 |
+|       inst             | design_1_zynq_ultra_ps_e_0_0_zynq_ultra_ps_e_v3_3_5_zynq_ultra_ps_e |          0 |          0 |       0 |    0 |      0 |      0 |      0 |    0 |          0 |
++------------------------+---------------------------------------------------------------------+------------+------------+---------+------+--------+--------+--------+------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
